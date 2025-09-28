@@ -1,6 +1,7 @@
 # 💫 About Me:
-An informatics engineering student at Universitas Islam Nusantara with experience in backend development. Proficient in building applications using the Nest.js Typescript framework, creating API documentation, designing databases, and applying Git features. One of the projects worked on was building the backend for an internal campus application using microservices architecture. Has a high learning spirit and is always eager to improve skills in backend development. Has good communication skills and is able to work effectively in a team.
+Backend Engineer with experience in .NET microservices and the TypeScript ecosystem (NestJS, TypeORM, Inertia.js), specializing in scalable backend systems, event-driven architecture, API integrations, and performance optimization. Skilled at implementing microservices and adapting existing third-party integration designs to better meet user needs, while continuously learning and improving.
 
+Passionate about writing clean, maintainable code and collaborating in Agile teams. In discussions, always bring data and test results to support ideas, ensuring solutions are well-considered. Strong communication skills help bridge the gap between backend engineers, QA, and Project Managers, while sharing experiences, challenges, and lessons learned with fellow backend engineers.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mnfs.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammad-nurfahmi-sugiarto) 
