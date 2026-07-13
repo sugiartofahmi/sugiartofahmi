@@ -1,7 +1,7 @@
 # 💫 About Me:
-Backend Engineer with experience in .NET microservices and the TypeScript ecosystem (NestJS, TypeORM, Inertia.js), specializing in scalable backend systems, event-driven architecture, API integrations, and performance optimization. Skilled at implementing microservices and adapting existing third-party integration designs to better meet user needs, while continuously learning and improving.
+Backend Engineer with 2+ years of hands-on experience designing and maintaining production backend systems using .NET (C#), TypeScript ecosystem, and Go. Specialized in microservices architecture, RESTful API development, event-driven architecture, and distributed systems. Recipient of Rookie of the Year at DOT Indonesia (2025).
 
-Passionate about writing clean, maintainable code and collaborating in Agile teams. In discussions, always bring data and test results to support ideas, ensuring solutions are well-considered. Strong communication skills help bridge the gap between backend engineers, QA, and Project Managers, while sharing experiences, challenges, and lessons learned with fellow backend engineers.
+Focused on performance tuning, code quality, and keeping codebases clean and maintainable. Able to handle complex production problems such as stabilizing a failing service, optimizing a slow query, or fixing legacy code issues. Works well across engineering, QA, and product teams and believes good communication is just as important as good code.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mnfs.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammad-nurfahmi-sugiarto) 
